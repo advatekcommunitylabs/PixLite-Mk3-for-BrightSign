@@ -1,16 +1,22 @@
 # PixLite Mk3 for BrightSign
 
-As the sun sets on screen, the lights around a gallery turn amber. When the first stars appear, the room fades to blue. We’re building a way to cue those lighting changes from a BrightSign presentation.
+We’re building a way for AV integrators and exhibit designers to cue pixel lighting from a BrightSign presentation. Imagine a gallery where the lights turn amber as the sun sets on screen, then fade to blue as the first stars appear.
 
 ![Illustration of a gallery where amber LED strips echo a sunset on screen](artwork/sunset.png)
 
 **Project preview.** You can explore the idea below. There’s no plugin to install yet. We still need to test playback and timing on a BrightSign player.
 
+## Where would you use it?
+
+- **Retail digital signage.** As a new product appears on screen, light up the shelf where shoppers can find it.
+- **Museums and interactive exhibits.** When a visitor selects a route on a touchscreen, trace that journey in light across a physical map.
+- **Visitor attractions and immersive spaces.** Start a lighting sequence as a pre-show film begins, then return to the welcome scene for the next group.
+
 ## How it would work
 
-You’d save each lighting scene on the PixLite Mk3 using [Advatek SHOWTime](https://www.advateklighting.com/software/showtime). In BrightSign Author, you’d choose a moment in the video and assign a scene to it.
+You’d save each lighting scene on the PixLite Mk3 using [Advatek SHOWTime](https://www.advateklighting.com/software/showtime). In BrightSign Author, you’d pair a moment in the video or a visitor’s selection with a scene.
 
-When the video reaches that point, the player would send a cue over the local network. The PixLite would play the scene from its microSD card. You could change the lighting without editing the film.
+At that moment, the player would send a cue over the local network. The PixLite would play the scene from its microSD card. You could change the lighting without editing the film.
 
 ## One film, three lighting cues
 
