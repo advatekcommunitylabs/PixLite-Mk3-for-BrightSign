@@ -2,7 +2,12 @@
 
 We’re building a way for AV integrators and exhibit designers to cue pixel lighting from a BrightSign presentation. Imagine a gallery where the lights turn amber as the sun sets on screen, then fade to blue as the first stars appear.
 
-![Illustration of a gallery where amber LED strips echo a sunset on screen](artwork/sunset.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="artwork/sunset.png">
+  <img src="artwork/gallery.gif" width="100%" alt="Illustrated gallery with light travelling along the LED strips as the film moves from teal daylight to an amber sunset and blue night.">
+</picture>
+
+*Illustrated loop, shown at an accelerated pace. [View the three stills](#one-film-three-lighting-cues).*
 
 **Project preview.** You can explore the idea below. There’s no plugin to install yet. We still need to test playback and timing on a BrightSign player.
 
@@ -14,9 +19,9 @@ We’re building a way for AV integrators and exhibit designers to cue pixel lig
 
 ## How it would work
 
-You’d save each lighting scene on the PixLite Mk3 using [Advatek SHOWTime](https://www.advateklighting.com/software/showtime). In BrightSign Author, you’d pair a moment in the video or a visitor’s selection with a scene.
-
-At that moment, the player would send a cue over the local network. The PixLite would play the scene from its microSD card. You could change the lighting without editing the film.
+1. **Create the lighting effects.** Use [SHOWTime Studio](https://www.advateklighting.com/tools/showtime-studio) in your browser to design and preview effects such as a travelling pulse or a looping shimmer. Export each effect as a SHOWTime scene (`.scn`) and save it to the PixLite Mk3’s microSD card.
+2. **Choose the cue.** In BrightSign Author, you’d link a moment in the video or a visitor’s selection to a scene.
+3. **Play the scene.** The player would send a cue over the local network. The PixLite would play the saved scene, so you could change the lighting without editing the film.
 
 ## One film, three lighting cues
 
@@ -25,7 +30,7 @@ At that moment, the player would send a cue over the local network. The PixLite 
 | ![Cool teal lights frame the lake](artwork/day.png) | ![Warm light fills the room](artwork/sunset.png) | ![Deep blue lights echo the night sky](artwork/night.png) |
 | Start with a cool teal glow as the lake comes into view. | Play an amber fade once as the sun dips behind the hills. | Loop a blue shimmer until the film restarts. |
 
-**[Download the illustrated walkthrough](https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign/archive/refs/heads/main.zip)**, extract the ZIP and open **gallery.html** in a browser. Choose a cue to see how the room changes. The walkthrough runs offline and uses illustrations. It sends no commands to equipment.
+**[Download the illustrated walkthrough](https://github.com/advatekcommunitylabs/PixLite-Mk3-for-BrightSign/archive/refs/heads/main.zip)**, extract the ZIP and open **gallery.html** in a browser. Select **Play loop** to see the lights move, or choose a cue to study a still. The walkthrough runs offline and uses illustrations. It sends no commands to equipment.
 
 ## What about monitoring?
 
