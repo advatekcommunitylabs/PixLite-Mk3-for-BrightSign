@@ -7,36 +7,34 @@
 <title>Gallery lighting study | Advatek Community Labs</title>
 <style>
 *{box-sizing:border-box}
-body{background:#090d19;color:#f4f6ff;margin:0;font:16px/1.45 system-ui,sans-serif}
+body{background:#f9f9f9;color:#353436;margin:0;font:16px/1.45 "Forma DJR Display","Century Gothic Pro","Century Gothic",Aptos,"Segoe UI",Arial,sans-serif}
 main{width:min(94%,1050px);margin:clamp(18px,4vh,52px) auto}
 header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-header{font-size:.81rem;letter-spacing:.08em;text-transform:uppercase;font-weight:650;color:#c0cae1}
-header span:first-child:before{content:"";display:inline-block;height:.86em;width:.86em;background:#60e8de;margin-right:.65em;border-radius:50%}
+header{font-size:.81rem;letter-spacing:.08em;text-transform:uppercase;font-weight:650;color:#763215;background:white;border:1px solid #e8e8e8;padding:8px 18px 8px 0;border-radius:10px}
+header img{width:184px;height:auto;aspect-ratio:auto}
+header span{background:#fff5ef;padding:.4em .7em;border:1px solid #e2d5cd;border-radius:6px}
 h1{font-size:clamp(1.6rem,4.2vw,3.1rem);line-height:1.12;letter-spacing:-.043em;margin:.55em 0 .25em}
-p{margin:0 0 1.2em;color:#c0cae1}
+p{margin:0 0 1.2em;color:#5d6675}
 fieldset{min-width:0;border:0;margin:0;padding:0}
 legend,input{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
-label{cursor:pointer;background:#161d31;border-radius:10px;padding:13px 5%;color:#e5e9f5;border:2px solid transparent;font-weight:600}
+label{cursor:pointer;background:white;border-radius:8px;padding:13px 5%;color:#353436;border:1px solid #c4c6cb;font-weight:600}
 label span{display:block;font:500 .88rem ui-monospace,monospace;opacity:.85;letter-spacing:.04em;margin-bottom:3px}
-label:hover{border-color:#92a2c5}
- #loop:checked~nav [for=loop]{background:#e4e8ff;color:#121933}
-#day:checked~nav [for=day]{background:#70ecdc;color:#0c2732}
-#sunset:checked~nav [for=sunset]{background:#ffa46d;color:#311320}
-#night:checked~nav [for=night]{background:#97baff;color:#081b45}
-#loop:focus-visible~nav [for=loop],#day:focus-visible~nav [for=day],#sunset:focus-visible~nav [for=sunset],#night:focus-visible~nav [for=night]{outline:3px solid white;outline-offset:2px}
+label:hover{border-color:#353436}
+#loop:checked~nav [for=loop],#day:checked~nav [for=day],#sunset:checked~nav [for=sunset],#night:checked~nav [for=night]{background:#353436;color:#fff;border-color:#353436;box-shadow:inset 0 -5px #f15a2c}
+#loop:focus-visible~nav [for=loop],#day:focus-visible~nav [for=day],#sunset:focus-visible~nav [for=sunset],#night:focus-visible~nav [for=night]{outline:3px solid #a03d12;outline-offset:2px}
 figure{display:none;margin:0}
 #loop:checked~.loop,#day:checked~.day,#sunset:checked~.sunset,#night:checked~.night{display:block}
-img{display:block;width:100%;aspect-ratio:2;border-radius:12px}
+figure img{display:block;width:100%;aspect-ratio:2;border-radius:12px}
 figcaption{padding:12px 0 16px;font-size:clamp(.96rem,2vw,1.13rem)}
-footer{color:#aab5ce;font-size:.87rem;border-top:1px solid #303954;padding:15px 0}
-@media(max-width:550px){header{font-size:.68rem}nav{gap:6px;grid-template-columns:repeat(2,1fr)}label{padding:9px 6px;font-size:.93rem}label span{font-size:.75rem}}
+footer{color:#5d6675;font-size:.87rem;border-top:1px solid #d2d2d2;padding:15px 0}
+@media(max-width:550px){header{font-size:.61rem;padding-right:8px}header img{width:142px}nav{gap:6px;grid-template-columns:repeat(2,1fr)}label{padding:9px 6px;font-size:.93rem}label span{font-size:.75rem}}
 @media(forced-colors:active){input:checked~nav label{forced-color-adjust:none}}
 </style>
 </head>
 <body>
 <main>
-<header><span>Advatek Community Labs</span><span>Illustrated preview</span></header>
+<header><img src="artwork/advatek-community-labs.png" alt="Advatek Community Labs"><span>Illustrated preview</span></header>
 <h1>One film, three lighting cues</h1>
 <p>Play the loop to see light travel around the room. Choose any cue to switch to a still.</p>
 <fieldset>
