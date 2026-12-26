@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'">
+<title>Gallery lighting study | Advatek Community Labs</title>
+<style>
+*{box-sizing:border-box}
+body{background:#090d19;color:#f4f6ff;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{width:min(94%,1050px);margin:clamp(18px,4vh,52px) auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+header{font-size:.81rem;letter-spacing:.08em;text-transform:uppercase;font-weight:650;color:#c0cae1}
+header span:first-child:before{content:"";display:inline-block;height:.86em;width:.86em;background:#60e8de;margin-right:.65em;border-radius:50%}
+h1{font-size:clamp(1.6rem,4.2vw,3.1rem);line-height:1.12;letter-spacing:-.043em;margin:.55em 0 .25em}
+p{margin:0 0 1.2em;color:#c0cae1}
+fieldset{min-width:0;border:0;margin:0;padding:0}
+legend,input{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+label{cursor:pointer;background:#161d31;border-radius:10px;padding:13px 5%;color:#e5e9f5;border:2px solid transparent;font-weight:600}
+label span{display:block;font:500 .88rem ui-monospace,monospace;opacity:.85;letter-spacing:.04em;margin-bottom:3px}
+label:hover{border-color:#92a2c5}
+#day:checked~nav [for=day]{background:#70ecdc;color:#0c2732}
+#sunset:checked~nav [for=sunset]{background:#ffa46d;color:#311320}
+#night:checked~nav [for=night]{background:#97baff;color:#081b45}
+#day:focus-visible~nav [for=day],#sunset:focus-visible~nav [for=sunset],#night:focus-visible~nav [for=night]{outline:3px solid white;outline-offset:2px}
+figure{display:none;margin:0}
+#day:checked~.day,#sunset:checked~.sunset,#night:checked~.night{display:block}
+img{display:block;width:100%;aspect-ratio:2;border-radius:12px}
+figcaption{padding:12px 0 16px;font-size:clamp(.96rem,2vw,1.13rem)}
+footer{color:#aab5ce;font-size:.87rem;border-top:1px solid #303954;padding:15px 0}
+@media(max-width:550px){header{font-size:.68rem}nav{gap:6px}label{padding:9px 6px;font-size:.93rem}label span{font-size:.75rem}}
+@media(forced-colors:active){input:checked~nav label{forced-color-adjust:none}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Advatek Community Labs</span><span>Illustrated preview</span></header>
+<h1>One film, three lighting cues</h1>
+<p>Choose a moment in the film to see how a matching lighting scene could change the room.</p>
+<fieldset>
+<legend>Film cue</legend>
+<input id="day" type="radio" name="cue" checked>
+<input id="sunset" type="radio" name="cue">
+<input id="night" type="radio" name="cue">
+<nav aria-label="Choose a cue">
+<label for="day"><span>00:00</span>Daylight</label>
+<label for="sunset"><span>00:12</span>Sunset</label>
+<label for="night"><span>00:24</span>Night</label>
+</nav>
+<figure class="day"><img src="artwork/day.png" alt="Teal strips frame a bright mountain lake in a gallery."><figcaption><strong>Opening shot.</strong> As the lake appears, a cool teal glow draws visitors towards the screen.</figcaption></figure>
+<figure class="sunset"><img src="artwork/sunset.png" alt="The same room glows amber around a setting sun."><figcaption><strong>One fade.</strong> As the sun drops, the lighting shifts from teal to amber. The fade plays once.</figcaption></figure>
+<figure class="night"><img src="artwork/night.png" alt="Blue light outlines the walls around a moonlit lake."><figcaption><strong>Looping scene.</strong> A blue shimmer would repeat through the night sequence until the film returns to daylight.</figcaption></figure>
+</fieldset>
+<footer><span>PixLite Mk3 for BrightSign</span><span>Offline illustration only. No hardware connection.</span></footer>
+</main>
+</body>
+</html>
