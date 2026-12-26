@@ -9,7 +9,13 @@ We’re building a way for AV integrators and exhibit designers to cue pixel lig
 
 *Illustrated loop, shown at an accelerated pace. [View the three stills](#one-film-three-lighting-cues).*
 
-**Project preview.** You can explore the idea below. There’s no plugin to install yet. We still need to test playback and timing on a BrightSign player.
+**Project preview.** The illustrated walkthrough below is available now. The plugin is still in development.
+
+## What we’ve tested
+
+We tried a shop’s daily schedule in BrightSign Author. We replaced the videos and assigned a lighting playlist for opening, a scene for daytime and a custom colour for the evening. When we reopened the three presentations and their schedule, the lighting choices were still in place. We didn’t have to rebuild any events.
+
+In a separate prototype, we could choose a scene or playlist from a dropdown. Our next step is to check on a BrightSign player that the right lights come on, stay in time when the video loops and recover after a power cut.
 
 ## Where would you use it?
 
